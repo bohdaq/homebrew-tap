@@ -1,28 +1,28 @@
 class Rws < Formula
   desc "HTTP/1.1, HTTP/2 and HTTP/3 web server, reverse proxy and app framework"
   homepage "https://rws8.tech"
-  version "18.36.1"
+  version "18.36.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.1/rws-18.36.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ac2192f028b501022fbf1ace9dfc7d4edee0d288a50db2b9d357826b5cde945e"
+      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.2/rws-18.36.2-aarch64-apple-darwin.tar.gz"
+      sha256 "71c8268380d8b4cf1aadd920dcf0ba7cc017659e1ac23e4c008270b4968b2fb3"
     end
     on_intel do
-      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.1/rws-18.36.1-x86_64-apple-darwin.tar.gz"
-      sha256 "79ecec84d032fc0a775142a2a5b5a045cdc88f79ff53d2a85182a9ff55132f67"
+      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.2/rws-18.36.2-x86_64-apple-darwin.tar.gz"
+      sha256 "a9bde215ce99069302e8553dacea91b8a1004826e94cf650548e84000f189ff9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.1/rws-18.36.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5be9b8734d4664397bc6626f83766f6928c10f459dd4b5431470970154efc3a6"
+      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.2/rws-18.36.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3ec17a424dd21b3f15024a9a054a1245632b6ce0ec0cf5ec4867d774196c4d34"
     end
     on_intel do
-      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.1/rws-18.36.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7765a7968640c82b6d20bd8e17dbfe04220d1adb754e5cb532ddcf9e9422d359"
+      url "https://github.com/bohdaq/rust-web-server/releases/download/18.36.2/rws-18.36.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9bf9dbd0aac30384c10b6df595dcfee54cbb46472d559bd830f8de41b43983fa"
     end
   end
 
